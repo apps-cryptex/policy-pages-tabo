@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tabo Account Deletion Policy – Cryptex</title>
+  <style>body{font-family:Arial,sans-serif;max-width:900px;margin:32px auto;padding:0 16px;line-height:1.6;color:#111827}h1,h2{color:#0f172a}.note{background:#fef2f2;border-left:4px solid #dc2626;padding:12px}</style>
+</head>
+<body>
+  <h1>Account Deletion Policy</h1>
+  <p><strong>Effective date:</strong> April 13, 2026</p>
+  <p>This page explains how users can delete their Tabo account and what happens to their data. Tabo is developed and operated by Cryptex.</p>
+
+  <h2>1) How to request deletion</h2>
+  <h3>In-app (primary method)</h3>
+  <ol>
+    <li>Open the <strong>Account</strong> tab (bottom navigation).</li>
+    <li>Tap <strong>Settings</strong>.</li>
+    <li>Tap <strong>Delete Account</strong>.</li>
+    <li>Select a reason and confirm deletion.</li>
+  </ol>
+
+  <h3>Web / email (alternative method)</h3>
+  <p>If you cannot access the app, request deletion by emailing <a href="mailto:support@taboiq.com?subject=Account%20Deletion%20Request">support@taboiq.com</a> from your registered email address, or by including your registered phone number in the request. We will process your request within a reasonable timeframe.</p>
+
+  <h2>2) What happens immediately upon deletion</h2>
+  <p>When you confirm deletion, the app submits your deletion request to our servers and performs best-effort cleanup. After a successful deletion response, you will be signed out of the app.</p>
+  <p><strong>Account deletion is processed as a soft delete first:</strong> your account is immediately deactivated and no longer accessible, and a <strong>30-day deletion window</strong> begins. After this window ends, we perform a <strong>hard delete</strong> of the account data (subject to limited retention required by law, security, or billing).</p>
+  <ul>
+    <li>The app calls our account deletion API endpoint (<code>DELETE /users/me/account</code>) with an optional audit reason.</li>
+    <li>The app attempts to delete chat-related data in Firebase Cloud Firestore, including messages you sent and your stored FCM token documents (best-effort).</li>
+    <li>The app attempts to remove the current device's FCM token from Firestore (best-effort) to reduce future push notifications.</li>
+    <li>The app signs you out locally and clears locally stored authentication tokens.</li>
+  </ul>
+
+  <h2>3) Soft delete vs. hard delete timeline</h2>
+  <ul>
+    <li><strong>Soft delete (immediate):</strong> your account is disabled, you are signed out, and your profile/listings are no longer accessible through the service.</li>
+    <li><strong>Hard delete (after 30 days):</strong> we permanently delete (or irreversibly anonymize) account data that is not required to be retained, and the deletion becomes permanent.</li>
+  </ul>
+
+  <h2>4) What data is affected</h2>
+  <p>Based on the current app implementation, account deletion is intended to remove or disable access to the following data associated with your account:</p>
+  <ul>
+    <li>Account profile information stored on our backend (your ability to authenticate and access the service is removed after deletion succeeds).</li>
+    <li>Your property listings and related content stored on our backend.</li>
+    <li>Chat data stored in Firebase Cloud Firestore, including messages you sent and conversation visibility for your account (best-effort cleanup from the client, plus an optional server-side cleanup call when configured).</li>
+    <li>FCM token records stored in Firebase Cloud Firestore used for push delivery (best-effort cleanup).</li>
+  </ul>
+
+  <h2>5) Data that may be retained</h2>
+  <p>Some data may need to be retained to meet legal, financial, and security obligations, even after account deletion:</p>
+  <ul>
+    <li>Transaction and billing records required for accounting, tax, and anti-fraud compliance.</li>
+    <li>Minimal security logs required for incident response and abuse prevention.</li>
+    <li>Any data subject to a lawful hold or regulatory request.</li>
+  </ul>
+  <p>Retained data is not used for marketing or any purpose beyond compliance, and is deleted as soon as the applicable retention period expires.</p>
+
+  <h2>6) Important notice</h2>
+  <div class="note"><strong>After the 30-day deletion window ends, deletion is permanent and cannot be undone.</strong> Once you request deletion, you will immediately lose access to your account, listings, and messages. Please ensure you no longer need this data before proceeding.</div>
+
+  <h2>7) Questions</h2>
+  <p>Cryptex - Developer of Tabo<br/>Contact: <a href="mailto:support@taboiq.com">support@taboiq.com</a></p>
+  <p><a href="index.html">Back to Legal Center</a></p>
+</body>
+</html>

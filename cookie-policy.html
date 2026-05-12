@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tabo Cookie &amp; Local Storage Policy – Cryptex</title>
+  <style>body{font-family:Arial,sans-serif;max-width:900px;margin:32px auto;padding:0 16px;line-height:1.6;color:#111827}h1,h2{color:#0f172a}</style>
+</head>
+<body>
+  <h1>Cookie &amp; Local Storage Policy</h1>
+  <p><strong>Effective date:</strong> April 13, 2026</p>
+  <p>This policy explains how Cryptex, the developer and operator of the Tabo app, uses local storage, device storage mechanisms, and cookies (where applicable) when you use the Tabo mobile app.</p>
+
+  <h2>1) How Tabo stores data on your device</h2>
+  <p>Tabo is a native mobile application. It does not use traditional browser cookies. Instead, it uses the following device-side storage mechanisms:</p>
+  <ul>
+    <li><strong>Secure device storage (flutter_secure_storage):</strong> Encrypted storage is used to hold authentication tokens (access token and refresh token) required to maintain your logged-in session. The app also stores a small amount of account metadata (e.g. user ID/email) and your selected language. This data is stored in the device's secure keystore (Android Keystore / iOS Keychain) and is not accessible to other apps.</li>
+    <li><strong>Shared preferences (SharedPreferences):</strong> Non-sensitive preferences - such as your selected language, notification settings (push, email, SMS), and privacy settings (profile visibility, analytics preference) - are stored in standard app preferences on your device.</li>
+  </ul>
+
+  <h2>2) Embedded web content and cookies</h2>
+  <p>Certain features load content in an embedded web browser (WebView) within the app:</p>
+  <ul>
+    <li><strong>Payment processing (PayTabs):</strong> When completing a payment, a PayTabs-hosted payment page is loaded in a WebView. This page may set cookies or use browser storage governed by PayTabs' own privacy and cookie policies. Tabo does not control or access cookies set by the PayTabs WebView.</li>
+    <li><strong>Legal / policy pages:</strong> The in-app legal center displays the policy HTML files bundled with the app. These are static local files and do not set cookies or contact external servers.</li>
+  </ul>
+
+  <h2>3) Why we use device storage</h2>
+  <ul>
+    <li>To keep you securely logged in without requiring you to re-enter credentials on every launch.</li>
+    <li>To remember your language and notification preferences across sessions.</li>
+    <li>To respect your privacy settings (profile visibility, analytics opt-in/out).</li>
+  </ul>
+
+  <h2>4) Your controls</h2>
+  <ul>
+    <li>You can clear app data from your device settings at any time, which will remove all locally stored tokens and preferences. You will need to log in again afterwards.</li>
+    <li>You can manage notification, privacy, and analytics preferences within the app (Account → Settings).</li>
+    <li>Clearing data in the PayTabs WebView context can be done through your device's browser storage settings, but is not required for normal use of the app.</li>
+    <li>Deleting your account (Account → Settings → Delete Account) signs you out locally and clears locally stored authentication tokens. It also requests server-side account deletion (soft delete immediately, then hard delete after 30 days, subject to limited retention required by law/security/billing).</li>
+  </ul>
+
+  <h2>5) Contact</h2>
+  <p>Cryptex – Developer of Tabo<br/>Email: <a href="mailto:support@taboiq.com">support@taboiq.com</a></p>
+  <p><a href="index.html">Back to Legal Center</a></p>
+</body>
+</html>

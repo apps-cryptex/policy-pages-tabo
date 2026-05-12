@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tabo Privacy Policy – Cryptex</title>
+  <style>body{font-family:Arial,sans-serif;max-width:900px;margin:32px auto;padding:0 16px;line-height:1.6;color:#111827}h1,h2{color:#0f172a}code{background:#f1f5f9;padding:2px 6px;border-radius:4px}.box{background:#f8fafc;padding:12px;border-left:4px solid #0f766e}</style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><strong>Effective date:</strong> April 13, 2026</p>
+  <p>This Privacy Policy describes how Cryptex ("we", "us", "our"), the developer and operator of the TABO app, collects, uses, shares, stores, and deletes personal data when you use the Tabo mobile app and related services.</p>
+
+  <h2>1) Data we collect</h2>
+  <ul>
+    <li><strong>Account data:</strong> name, email (optional), phone number, password (hashed by backend), date of birth, gender, about/bio text, WhatsApp contact number (if provided), account role (individual or agency).</li>
+    <li><strong>Agency account data:</strong> agency name, agency logo, and any documentation submitted as part of an agency application.</li>
+    <li><strong>Property listings you create:</strong> listing title, description, price, currency, category, images, and location information you select in the app (for example: governorate, city, and district via selection lists), plus category-specific attributes.</li>
+    <li><strong>Communications:</strong> messages you send through in-app chat (stored in Firebase Cloud Firestore) and any content submitted via support interactions or user/listing reports.</li>
+    <li><strong>Device and technical data:</strong> app version, device model, OS version, language preference, network diagnostics, and crash/error logs.</li>
+    <li><strong>Payment flow data:</strong> payment status and transaction reference returned by our payment provider (PayTabs). Card details and full payment credentials are entered on PayTabs-hosted pages and are not stored by us.</li>
+    <li><strong>Notification tokens:</strong> Firebase Cloud Messaging (FCM) device tokens are stored to deliver push notifications to your device.</li>
+  </ul>
+
+  <h2>2) Why we process data</h2>
+  <ul>
+    <li>To create and secure your account, authenticate sessions (via our REST API and Firebase Authentication), and prevent fraud/abuse.</li>
+    <li>To publish, manage, and display property listings and user-generated content.</li>
+    <li>To operate the in-app chat system and deliver push notifications.</li>
+    <li>To enable messaging, customer support, and account recovery.</li>
+    <li>To process paid boosts, featured listings, and subscription plans, and to maintain billing records.</li>
+    <li>To improve reliability, troubleshoot technical issues, and measure service performance.</li>
+    <li>To comply with legal obligations.</li>
+  </ul>
+
+  <h2>3) Legal bases (where applicable)</h2>
+  <p>Depending on your region, we process data based on: contract performance (to provide the service you requested), legitimate interests (security, fraud prevention, service improvement), your consent (for optional permissions such as notifications), and legal compliance.</p>
+
+  <h2>4) Permissions used in the app</h2>
+  <ul>
+    <li><strong>Camera:</strong> to capture photos for listing images and profile pictures.</li>
+    <li><strong>Photos/Media library:</strong> to select and upload listing images, videos, documents, and profile photos from your device.</li>
+    <li><strong>Notifications:</strong> to send account updates, chat messages, and listing activity alerts (if enabled by you).</li>
+  </ul>
+  <p>All permissions are requested at the point of use and can be revoked at any time from your device settings. Revoking a permission disables only the features that depend on it.</p>
+
+  <h2>5) Third-party service providers</h2>
+  <p>We use the following third-party services to operate Tabo. Each provider processes data under their own privacy terms.</p>
+  <ul>
+    <li><strong>Firebase Authentication (Google LLC):</strong> issues authentication tokens for the in-app chat system using credentials from our backend. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></li>
+    <li><strong>Firebase Cloud Firestore (Google LLC):</strong> stores and syncs chat conversations and FCM device tokens. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></li>
+    <li><strong>Firebase Cloud Messaging / FCM (Google LLC):</strong> delivers push notifications to your device.</li>
+    <li><strong>PayTabs:</strong> processes payments for boosts, subscriptions, and listing plans via a hosted payment page loaded in an in-app WebView. Tabo does not receive or store card data.</li>
+    <li><strong>Tabo REST API (taboiq.com):</strong> our own backend servers host all account, listing, and search data. Servers may be operated in the United States or other regions under our control.</li>
+  </ul>
+
+  <h2>6) Sharing of data</h2>
+  <ul>
+    <li>With the service providers listed above, under data protection obligations.</li>
+    <li>With other users and public visitors for listing and profile elements you choose to publish (e.g. listing details, agency name, contact preferences).</li>
+    <li>With law enforcement or regulators where legally required.</li>
+    <li>In connection with business transfers (merger, acquisition, asset sale), with notice to users where required.</li>
+    <li>We do not sell your personal data to third parties.</li>
+  </ul>
+
+  <h2>7) Data retention and account deletion</h2>
+  <p>We retain data only as long as needed for the purposes described above, including legal obligations, dispute resolution, and abuse prevention.</p>
+  <p><strong>Deletion timeline:</strong> account deletion is processed as a <strong>soft delete immediately</strong> (account deactivated and no longer accessible), followed by a <strong>hard delete after 30 days</strong>, subject to limited retention required by law, security, or billing.</p>
+  <p>When you request account deletion in the app, the app:</p>
+  <ul>
+    <li>Calls our backend account-deletion endpoint (<code>DELETE /users/me/account</code>) with an optional audit reason.</li>
+    <li>Attempts a best-effort cleanup of chat-related data stored in Firebase Cloud Firestore (including messages you sent, conversation visibility flags, and stored FCM token documents).</li>
+    <li>Signs you out locally and clears locally stored authentication tokens.</li>
+  </ul>
+  <p>See our <a href="account-deletion-policy.html">Account Deletion Policy</a> for details.</p>
+
+  <h2>8) Your choices and rights</h2>
+  <ul>
+    <li>Access, correction, portability, objection, and deletion of your personal data (where applicable by law).</li>
+    <li>Manage app permissions (camera/photos and notifications) from your device settings at any time.</li>
+    <li>Manage notification and privacy preferences in the app (Account → Settings). Some preferences are stored locally on your device.</li>
+    <li>Control visibility of your profile information (phone number, WhatsApp, online status) from Privacy settings in the app.</li>
+    <li>Request account deletion in-app (Account tab → Settings → Delete Account) or by emailing support@taboiq.com.</li>
+  </ul>
+
+  <h2>9) Regional privacy rights (Iraq &amp; Middle East)</h2>
+  <p>Cryptex operates Tabo primarily in Iraq and the broader Middle East and Gulf region. We handle personal data in accordance with applicable data protection laws in these jurisdictions.</p>
+  <ul>
+    <li><strong>Iraq:</strong> We comply with applicable Iraqi laws governing the collection and processing of personal information.</li>
+    <li><strong>Gulf Cooperation Council (GCC) countries:</strong> For users in Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, and Oman, we observe applicable national data protection and electronic transactions regulations.</li>
+    <li><strong>Right to access and correction:</strong> You may request access to or correction of your personal data by contacting us at support@taboiq.com.</li>
+    <li><strong>Right to deletion:</strong> You can request account deletion in the app (Account tab → Settings → Delete Account), or by emailing support@taboiq.com.</li>
+    <li><strong>Data localization:</strong> Where legally required, we take steps to ensure that personal data is handled consistently with applicable local data residency requirements.</li>
+  </ul>
+
+  <h2>10) Children</h2>
+  <p>The service is not directed to children under 13 (or the minimum age required by local law). We do not knowingly collect data from children below the legal threshold. If you believe a child has provided us with personal data, please contact us and we will delete it.</p>
+
+  <h2>11) Security</h2>
+  <p>We use reasonable technical and organizational safeguards to protect personal data, including encrypted storage for authentication tokens on your device. No method of transmission or storage is 100% secure.</p>
+
+  <h2>12) International data transfers</h2>
+  <p>Your data may be processed in countries different from your country of residence (including the United States, where some of our infrastructure and third-party providers are located). Where required by applicable law, we apply transfer safeguards.</p>
+
+  <h2>13) Changes to this policy</h2>
+  <p>We may update this policy periodically. The latest version will always be posted at this URL with an updated effective date. Continued use of the app after a material change constitutes acceptance of the updated policy.</p>
+
+  <h2>14) Contact us</h2>
+  <div class="box">
+    <p>Cryptex – Developer of Tabo<br/>
+    Email: <a href="mailto:support@taboiq.com">support@taboiq.com</a><br/>
+    Subject line recommendation: <code>Privacy Request</code></p>
+  </div>
+
+  <p><a href="index.html">Back to Legal Center</a></p>
+</body>
+</html>
